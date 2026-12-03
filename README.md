@@ -29,6 +29,10 @@ Give the component a height of at least about 700 px. GitHub Pages does not bloc
 To switch between both in one iframe, set the URL to
 `https://<your-username>.github.io/<repository-name>/$(presentation)` and map an Input dropdown with the two file names to a string View variable called `presentation`.
 
+## Look and feel
+
+The pages follow the Vaillant Group web style (look and feel only, no logo or company name): teal `#00887d` as primary colour, navy `#2a507c` as secondary, charcoal `#2c2c2c` text and dark sections, warm paper `#f6f5f4` backgrounds. The intro of each explainer and the landing page use the vaillant-group.com stage layout: a mint `#eaf1f0` background, the headline in white capitals on teal bands, and the intro text in a white card with a light grey outline.
+
 ## Dependencies
 
 Each page is a single HTML file. It uses the Vaillant Group type stack (Compatil Fact for headings where installed, otherwise Arial; Arial for body text) and loads GSAP 3.12.5 + ScrollTrigger (jsDelivr) from CDNs. Without them, the content stays fully readable, just without animation.
