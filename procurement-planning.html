@@ -264,6 +264,19 @@
     h1, h2 { font-family: "Compatil Fact", Arial, Helvetica, sans-serif; color: var(--accent); }
     h3 { font-family: "Compatil Fact", Arial, Helvetica, sans-serif; }
     .dark h1, .dark h2 { color: var(--white); }
+    /* Intro in Vaillant Group stage style: mint stage, white uppercase headline on teal band, white teaser card */
+    .hero { --tint: #eaf1f0; background: var(--tint); color: var(--ink); }
+    .hero .kicker { color: var(--accent); font-weight: 700; }
+    .hero h1 { max-width: 15ch; margin-left: .3em; color: var(--white); font-size: clamp(1.9rem, min(4.4vw, 7.2svh), 4.25rem); font-weight: 700; letter-spacing: 0; line-height: 1.36; text-transform: uppercase; -webkit-font-smoothing: antialiased; }
+    .hero h1 span { padding: .05em 0 .02em; background: var(--accent); box-shadow: .3em 0 0 var(--accent), -.3em 0 0 var(--accent); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .hero__grid > div:last-child { padding: clamp(1.1rem, 3svh, 1.75rem) clamp(1.1rem, 2.4vw, 1.75rem); background: var(--white); box-shadow: 0 0 0 1px #ececec; }
+    .hero .lede { color: var(--ink); }
+    .hero .micro { color: var(--muted); }
+    .hero__diagram { opacity: .4; }
+    .hero__diagram .h-line { stroke: var(--accent); opacity: .5; }
+    .hero__diagram .h-node { fill: var(--tint); stroke: var(--accent); }
+    .hero__diagram .h-focus { fill: var(--accent-2); }
+    .hero__diagram .h-focus-line { stroke: var(--accent-2); }
   </style>
 </head>
 <body>
@@ -271,7 +284,7 @@
   <main aria-keyshortcuts="ArrowUp ArrowDown">
 
     <!-- 1 · The question -->
-    <section class="section dark frame-fit hero" id="question" data-section="1">
+    <section class="section frame-fit hero" id="question" data-section="1">
       <div class="section__inner frame-fit__inner">
         <svg class="hero__diagram" viewBox="0 0 520 420" role="img" aria-label="A forecast change for one finished product cascades down through sub-assemblies to many purchased materials.">
           <path class="h-focus-line" d="M260 40 L80 170"/>
@@ -321,7 +334,7 @@
         <div class="hero__grid">
           <div class="reveal">
             <p class="kicker">Example · Procurement planning</p>
-            <h1>A new forecast just landed. What do we actually need to buy?</h1>
+            <h1><span>A new forecast just landed. What do we actually need to buy?</span></h1>
           </div>
           <div class="reveal">
             <p class="lede">A change in demand for one product spreads through hundreds of materials. This page shows how the procurement planning simulator works out exactly which raw-material orders are needed, and when, how much and why. It does this in a safe copy of the plan, so SAP stays untouched.</p>
